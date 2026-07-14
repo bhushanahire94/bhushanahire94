@@ -1,8 +1,8 @@
 
 💫 About Me:
-👋 I’m Full stack developer 
-📫 How to reach me bhushanahire94@gmail.com
-
+👋 I’m Full stack developer<br><br> 
+📫 How to reach me bhushanahire94@gmail.com<br><br>
+<hr>
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.linkedin.com/in/bhushan-ahire-0782b410b/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://github.com/bhushanahire94) 
 
